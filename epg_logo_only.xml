@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="manikappsstore-logo-epg">
+<channel id="btv-ctg.bd"><display-name>BTV CTG</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/btv-ctg.jpg"/></channel>
+<channel id="atn-bangla.bd"><display-name>ATN Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/atn-bangla.jpg"/></channel>
+<channel id="atn-bangla-uk.bd"><display-name>ATN Bangla UK</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/atn-bangla.jpg"/></channel>
+<channel id="ntv.bd"><display-name>NTV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ntv.jpg"/></channel>
+<channel id="ntv-europe.bd"><display-name>NTV Europe</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ntv-europe.jpg"/></channel>
+<channel id="channel-i.bd"><display-name>Channel I</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-i.jpg"/></channel>
+<channel id="deepto-tv.bd"><display-name>Deepto TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/deppto-tv.jpg"/></channel>
+<channel id="boishakhi-tv.bd"><display-name>Boishakhi TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/boishakhi-tv.jpg"/></channel>
+<channel id="maasranga-hd.bd"><display-name>MAASRANGA HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/maasranga-hd.jpg"/></channel>
+<channel id="maasranga-tv.bd"><display-name>Maasranga TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/maasranga-tv.jpg"/></channel>
+<channel id="mohona-tv.bd"><display-name>Mohona TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mohona-tv.jpg"/></channel>
+<channel id="bangla-vision.bd"><display-name>Bangla Vision</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/banglavision.jpg"/></channel>
+<channel id="banglavision.bd"><display-name>BANGLAVISION</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/banglavision.jpg"/></channel>
+<channel id="channel-s.bd"><display-name>Channel S</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-s.jpg"/></channel>
+<channel id="desh-tv.bd"><display-name>Desh TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/desh-tv.jpg"/></channel>
+<channel id="movie-bangla.bd"><display-name>Movie Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/movie-bangla.jpg"/></channel>
+<channel id="my-tv.bd"><display-name>My TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/my-tv.jpg"/></channel>
+<channel id="asian-tv.bd"><display-name>Asian TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/asian-tv.jpg"/></channel>
+<channel id="ekushey-tv.bd"><display-name>Ekushey TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekushey-tv.jpg"/></channel>
+<channel id="bangla-tv.bd"><display-name>Bangla Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bangla-tv.jpg"/></channel>
+<channel id="duronto-tv.bd"><display-name>Duronto TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/duronto-tv.jpg"/></channel>
+<channel id="nagorik.bd"><display-name>Nagorik</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nagorik.jpg"/></channel>
+<channel id="star-jalsha-hd.bd"><display-name>Star Jalsha HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha-hd.jpg"/></channel>
+<channel id="star-jalsha.bd"><display-name>Star Jalsha</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha.jpg"/></channel>
+<channel id="jalsha-bangla-bd.bd"><display-name>Jalsha Bangla BD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha.jpg"/></channel>
+<channel id="jalsha-movies-hd.bd"><display-name>Jalsha Movies HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/jalsha-movies-hd.jpg"/></channel>
+<channel id="zee-bangla.bd"><display-name>Zee Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bangla.jpg"/></channel>
+<channel id="colors-bangla.bd"><display-name>Colors Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-bangla.jpg"/></channel>
+<channel id="enter-10-bangla.bd"><display-name>Enter 10 Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/enter-10-bangla.jpg"/></channel>
+<channel id="enterr10-bangla.bd"><display-name>Enterr10 Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/enterr10-bangla.jpg"/></channel>
+<channel id="ruposhi-bangla.bd"><display-name>Ruposhi Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ruposhi-bangla.jpg"/></channel>
+<channel id="r-plus-gold.bd"><display-name>R Plus Gold</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/r-plus.jpg"/></channel>
+<channel id="dd-bangla.bd"><display-name>DD Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dd-bangla.jpg"/></channel>
+<channel id="colors-cineplex.bd"><display-name>Colors Cineplex</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-cineplex-hd.jpg"/></channel>
+<channel id="goldmines.bd"><display-name>Goldmines</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/goldmines.jpg"/></channel>
+<channel id="goldmines-bollywood.bd"><display-name>Goldmines Bollywood</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/goldmines.jpg"/></channel>
+<channel id="goldmines-movies.bd"><display-name>Goldmines Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/goldmines.jpg"/></channel>
+<channel id="manoranjan-movies.bd"><display-name>Manoranjan Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/manoranjan-movies.jpg"/></channel>
+<channel id="jamuna-tv.bd"><display-name>Jamuna TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/jamuna-tv.jpg"/></channel>
+<channel id="news-24-hd.bd"><display-name>News 24 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/news-24.jpg"/></channel>
+<channel id="news-24.bd"><display-name>News 24</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/news-24.jpg"/></channel>
+<channel id="dbc-news.bd"><display-name>DBC News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dbc-news.jpg"/></channel>
+<channel id="ekattor-tv.bd"><display-name>Ekattor TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekattor-tv.jpg"/></channel>
+<channel id="atn-news.bd"><display-name>ATN News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/atn-news.jpg"/></channel>
+<channel id="somoy-tv-hd.bd"><display-name>SOMOY TV HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/somoy-tv.jpg"/></channel>
+<channel id="somoy-tv.bd"><display-name>Somoy TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/somoy-tv.jpg"/></channel>
+<channel id="ekhon-tv.bd"><display-name>Ekhon TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekhon-tv.jpg"/></channel>
+<channel id="independent-tv.bd"><display-name>Independent TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/independent-tv.jpg"/></channel>
+<channel id="channel-24.bd"><display-name>Channel 24</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-24.jpg"/></channel>
+<channel id="r-plus.bd"><display-name>R Plus</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/r-plus.jpg"/></channel>
+<channel id="ananda-tv.bd"><display-name>Ananda TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ananda-tv.jpg"/></channel>
+<channel id="dhoom-music-bangla.bd"><display-name>Dhoom Music Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dhoom-music-bangla.jpg"/></channel>
+<channel id="sangeet-bangla.bd"><display-name>Sangeet Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sangeet-bangla.jpg"/></channel>
+<channel id="9x-jalwa.bd"><display-name>9X Jalwa</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9x-jalwa.jpg"/></channel>
+<channel id="9x-jhakaas.bd"><display-name>9X Jhakaas</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9x-jhakaas.jpg"/></channel>
+<channel id="9x-tashan.bd"><display-name>9X Tashan</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9x-tashan.jpg"/></channel>
+<channel id="9xm.bd"><display-name>9XM</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9xm.jpg"/></channel>
+<channel id="b4u-music.bd"><display-name>B4U Music</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/b4u-music.jpg"/></channel>
+<channel id="jalwa.bd"><display-name>Jalwa</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9x-jalwa.jpg"/></channel>
+<channel id="mastiii.bd"><display-name>Mastiii</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mastiii-music.jpg"/></channel>
+<channel id="music-india.bd"><display-name>Music India</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/music-india.jpg"/></channel>
+<channel id="mtv.bd"><display-name>MTV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mtv.jpg"/></channel>
+<channel id="star-sports-2-hd.bd"><display-name>STAR SPORTS 2 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-2-hd.jpg"/></channel>
+<channel id="star-sports-2.bd"><display-name>Star Sports 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-2.jpg"/></channel>
+<channel id="a-sports-hd.bd"><display-name>A Sports HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/a-sports-hd.jpg"/></channel>
+<channel id="premier-sports-2.bd"><display-name>Premier Sports 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/premier-sports-2.jpg"/></channel>
+<channel id="bein-sports-xtra.bd"><display-name>beIN SPORTS XTRA</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="bein-sports-xtra-backup-1.bd"><display-name>beIN SPORTS XTRA [Backup 1]</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="bein-sports-xtra-en-espanol.bd"><display-name>beIN Sports XTRA en Espanol</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="espn.bd"><display-name>ESPN</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/espn.jpg"/></channel>
+<channel id="fox-sports-1.bd"><display-name>Fox Sports 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/fox-sports-1.jpg"/></channel>
+<channel id="laliga-hd.bd"><display-name>Laliga HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/laliga.jpg"/></channel>
+<channel id="iqra-bangla.bd"><display-name>Iqra Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/iqra-bangla.jpg"/></channel>
+<channel id="madani-tv.bd"><display-name>Madani TV</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/madani-tv.jpg"/></channel>
+<channel id="discovery-kids.bd"><display-name>Discovery Kids</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-kids.jpg"/></channel>
+<channel id="3abn-kids.bd"><display-name>3ABN Kids</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/3abn-kids.jpg"/></channel>
+<channel id="cartoon-network.bd"><display-name>Cartoon Network</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cartoon-network.jpg"/></channel>
+<channel id="disney-channel-india.bd"><display-name>Disney Channel India</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/disney-channel.jpg"/></channel>
+<channel id="disney-jr.bd"><display-name>Disney Jr.</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/disney-jr.jpg"/></channel>
+<channel id="animal-planet.bd"><display-name>Animal Planet</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/animal-planet.jpg"/></channel>
+<channel id="bbc-earth.bd"><display-name>BBC Earth</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bbc-earth.jpg"/></channel>
+<channel id="cgtn-documentary.bd"><display-name>CGTN Documentary</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cgtn-docu.jpg"/></channel>
+<channel id="discovery-pakistan.bd"><display-name>Discovery Pakistan</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery.jpg"/></channel>
+<channel id="history.bd"><display-name>History</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/history-tv-hd.jpg"/></channel>
+<channel id="tlc.bd"><display-name>TLC</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tlc.jpg"/></channel>
+<channel id="travel-xp.bd"><display-name>TRAVEL XP</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/travel-xp.jpg"/></channel>
+<channel id="travelxp-bangla.bd"><display-name>Travelxp Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/travel-xp.jpg"/></channel>
+<channel id="bein-sports-en-espa-ol.bd"><display-name>beIN SPORTS en Español</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="bein-sports-usa.bd"><display-name>beIN Sports usa</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="us-bein-sports-hd.bd"><display-name>US: BEIN Sports HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="us-bein-sports-2-hd.bd"><display-name>US: BEIN Sports 2 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="us-bein-sports-5-hd.bd"><display-name>US: BEIN Sports 5 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="us-bein-sports-6-hd.bd"><display-name>US: BEIN Sports 6 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ca-bein-sports-hd.bd"><display-name>CA: BEIN Sports HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-4-hd.bd"><display-name>FR: BEIN Sports MAX 4 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-5-hd.bd"><display-name>FR: BEIN Sports MAX 5 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-10-hd.bd"><display-name>FR: BEIN Sports MAX 10 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-3-hd.bd"><display-name>FR: BEIN Sports 3 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-6-hd.bd"><display-name>FR: BEIN Sports MAX 6 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-7-hd.bd"><display-name>FR: BEIN Sports MAX 7 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-8-hd.bd"><display-name>FR: BEIN Sports MAX 8 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="fr-bein-sports-max-9-hd.bd"><display-name>FR: BEIN Sports MAX 9 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ar-vip-bein-sports-6-hd.bd"><display-name>AR: VIP BEIN Sports 6 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ar-bein-sports-7-hd.bd"><display-name>AR: Bein Sports 7 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ar-bein-bein-sports-8-fhd.bd"><display-name>AR.bein| BEIN Sports 8 FHD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ar-bein-sports-1-sd.bd"><display-name>AR: BEIN Sports 1 SD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="ar-vip-bein-sports-2-hd.bd"><display-name>AR: VIP BEIN Sports 2 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-2-hd.bd"><display-name>TR: BEIN Sports 2 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-1-hd.bd"><display-name>TR: BEIN Sports 1 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-3-hd.bd"><display-name>TR: BEIN Sports 3 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-4-hd.bd"><display-name>TR: BEIN Sports 4 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-5-hd.bd"><display-name>TR: BEIN Sports 5 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-haber-hd.bd"><display-name>TR: BEIN Sports Haber HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="tr-bein-sports-max-2-hd.bd"><display-name>TR: BEIN Sports MAX 2 HD</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="4-sports.bd"><display-name>4 Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/4-sports.jpg"/></channel>
+<channel id="9xm-1.bd"><display-name>9Xm 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/9xm-1.jpg"/></channel>
+<channel id="nagorik-tv.bd"><display-name>Nagorik Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/Nagorik-tv.jpg"/></channel>
+<channel id="a-sports.bd"><display-name>A Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/a-sports.jpg"/></channel>
+<channel id="aakaash-bangla-tv.bd"><display-name>Aakaash Bangla Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/aakaash-bangla-tv.jpg"/></channel>
+<channel id="abc-7-bay.bd"><display-name>Abc 7 Bay</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/abc-7-bay.jpg"/></channel>
+<channel id="abc-news.bd"><display-name>Abc News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/abc-news.jpg"/></channel>
+<channel id="al-jazeera-1.bd"><display-name>Al Jazeera 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/al-jazeera-1.jpg"/></channel>
+<channel id="al-jazeera.bd"><display-name>Al Jazeera</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/al-jazeera.jpg"/></channel>
+<channel id="aljazeera.bd"><display-name>Aljazeera</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/aljazeera.jpg"/></channel>
+<channel id="aljazeeta-hd.bd"><display-name>Aljazeeta Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/aljazeeta-hd.jpg"/></channel>
+<channel id="ananda-tv-1.bd"><display-name>Ananda Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ananda-tv-1.jpg"/></channel>
+<channel id="anb-news.bd"><display-name>Anb News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/anb-news.jpg"/></channel>
+<channel id="and-flix-hd.bd"><display-name>And Flix Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-flix-hd.jpg"/></channel>
+<channel id="and-pictures.bd"><display-name>And Pictures</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-pictures.jpg"/></channel>
+<channel id="and-picturs-hd.bd"><display-name>And Picturs Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-picturs-hd.jpg"/></channel>
+<channel id="and-prive-hd.bd"><display-name>And Prive Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-prive-hd.jpg"/></channel>
+<channel id="and-tv-hd.bd"><display-name>And Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-tv-hd.jpg"/></channel>
+<channel id="and-xplore.bd"><display-name>And Xplore</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/and-xplore.jpg"/></channel>
+<channel id="animal-planet-1.bd"><display-name>Animal Planet 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/animal-planet-1.jpg"/></channel>
+<channel id="animal-planet-hd.bd"><display-name>Animal Planet Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/animal-planet-hd.jpg"/></channel>
+<channel id="asports.bd"><display-name>Asports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/asports.jpg"/></channel>
+<channel id="astro-cricket.bd"><display-name>Astro Cricket</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/astro-cricket.jpg"/></channel>
+<channel id="atn-news-2.bd"><display-name>Atn News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/atn-news%20%282%29.jpg"/></channel>
+<channel id="awaaz-india.bd"><display-name>Awaaz India</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/awaaz-india.jpg"/></channel>
+<channel id="axn-hd.bd"><display-name>Axn Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/axn-hd.jpg"/></channel>
+<channel id="b4u-movies-apac.bd"><display-name>B4U Movies Apac</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/b4u-movies-apac.jpg"/></channel>
+<channel id="b4u-movies-india.bd"><display-name>B4U Movies India</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/b4u-movies-india.jpg"/></channel>
+<channel id="b4u-movies.bd"><display-name>B4U Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/b4u-movies.jpg"/></channel>
+<channel id="bahrain-sports-1.bd"><display-name>Bahrain Sports 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bahrain-sports-1.jpg"/></channel>
+<channel id="bahrain-sports-2.bd"><display-name>Bahrain Sports 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bahrain-sports-2.jpg"/></channel>
+<channel id="bal-bharat.bd"><display-name>Bal Bharat</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bal-bharat.jpg"/></channel>
+<channel id="bangladesh-televison.bd"><display-name>Bangladesh Televison</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bangladesh-televison.jpg"/></channel>
+<channel id="banglavision-tv.bd"><display-name>Banglavision Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/banglavision-tv.jpg"/></channel>
+<channel id="bbc-earth-hd.bd"><display-name>Bbc Earth Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bbc-earth-hd.jpg"/></channel>
+<channel id="bbc-news.bd"><display-name>Bbc News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bbc-news.jpg"/></channel>
+<channel id="bein-sports.bd"><display-name>Bein Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bein-sports.jpg"/></channel>
+<channel id="bijoy-tv.bd"><display-name>Bijoy Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/bijoy-tv.jpg"/></channel>
+<channel id="btv-1.bd"><display-name>Btv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/btv%20%281%29.jpg"/></channel>
+<channel id="btv-national-hd.bd"><display-name>Btv National Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/btv-national-hd.jpg"/></channel>
+<channel id="btv-world-1.bd"><display-name>Btv World</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/btv-world%20%281%29.jpg"/></channel>
+<channel id="btv-world.bd"><display-name>Btv World</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/btv-world.jpg"/></channel>
+<channel id="cartoon-network-1.bd"><display-name>Cartoon Network</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cartoon-network%20%281%29.jpg"/></channel>
+<channel id="cartoon-network-hd.bd"><display-name>Cartoon Network Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cartoon-network-hd.jpg"/></channel>
+<channel id="cbs-tv.bd"><display-name>Cbs Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cbs-tv.jpg"/></channel>
+<channel id="cgtn-docu.bd"><display-name>Cgtn Docu</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cgtn-docu.jpg"/></channel>
+<channel id="channel-9.bd"><display-name>Channel 9</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-9.jpg"/></channel>
+<channel id="channel-i-1.bd"><display-name>Channel I 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-i-1.jpg"/></channel>
+<channel id="channel-win.bd"><display-name>Channel Win</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/channel-win.jpg"/></channel>
+<channel id="cnbc-tv.bd"><display-name>Cnbc Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cnbc-tv.jpg"/></channel>
+<channel id="cnn.bd"><display-name>Cnn</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/cnn.jpg"/></channel>
+<channel id="colors-bangla-cinema.bd"><display-name>Colors Bangla Cinema</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-bangla-cinema.jpg"/></channel>
+<channel id="colors-bangla-hd.bd"><display-name>Colors Bangla Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-bangla-hd.jpg"/></channel>
+<channel id="colors-cineplex-hd.bd"><display-name>Colors Cineplex Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-cineplex-hd.jpg"/></channel>
+<channel id="colors-hd.bd"><display-name>Colors Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors-hd.jpg"/></channel>
+<channel id="colors.bd"><display-name>Colors</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/colors.jpg"/></channel>
+<channel id="dabangg.bd"><display-name>Dabangg</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dabangg.jpg"/></channel>
+<channel id="dbc-news-1.bd"><display-name>Dbc News 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dbc-news-1.jpg"/></channel>
+<channel id="dd-sports.bd"><display-name>Dd Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dd-sports.jpg"/></channel>
+<channel id="deen-tv.bd"><display-name>Deen Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/deen-tv.jpg"/></channel>
+<channel id="deppto-tv.bd"><display-name>Deppto Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/deppto-tv.jpg"/></channel>
+<channel id="dhaka-fm.bd"><display-name>Dhaka Fm</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dhaka-fm.jpg"/></channel>
+<channel id="dhamaka-movies.bd"><display-name>Dhamaka Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dhamaka-movies.jpg"/></channel>
+<channel id="dhinchaak.bd"><display-name>Dhinchaak</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dhinchaak.jpg"/></channel>
+<channel id="dhoom-music.bd"><display-name>Dhoom Music</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dhoom-music.jpg"/></channel>
+<channel id="discovery-bangla.bd"><display-name>Discovery Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-bangla.jpg"/></channel>
+<channel id="discovery-hd-1.bd"><display-name>Discovery Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-hd%20%281%29.jpg"/></channel>
+<channel id="discovery-hd-investigation.bd"><display-name>Discovery Hd Investigation</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-hd-investigation.jpg"/></channel>
+<channel id="discovery-hd.bd"><display-name>Discovery Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-hd.jpg"/></channel>
+<channel id="discovery-science.bd"><display-name>Discovery Science</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-science.jpg"/></channel>
+<channel id="discovery-turbo.bd"><display-name>Discovery Turbo</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery-turbo.jpg"/></channel>
+<channel id="discovery.bd"><display-name>Discovery</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/discovery.jpg"/></channel>
+<channel id="disney-channel.bd"><display-name>Disney Channel</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/disney-channel.jpg"/></channel>
+<channel id="drama-24.bd"><display-name>Drama 24</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/drama-24.jpg"/></channel>
+<channel id="dubai-sports-2.bd"><display-name>Dubai Sports 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dubai-sports-2.jpg"/></channel>
+<channel id="dubai-sports-3.bd"><display-name>Dubai Sports 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dubai-sports-3.jpg"/></channel>
+<channel id="dubai-sports.bd"><display-name>Dubai Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dubai-sports.jpg"/></channel>
+<channel id="dw-news-1.bd"><display-name>Dw News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dw-news%20%281%29.jpg"/></channel>
+<channel id="dw-news.bd"><display-name>Dw News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/dw-news.jpg"/></channel>
+<channel id="ekattor-tv-1.bd"><display-name>Ekattor Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekattor-tv-1.jpg"/></channel>
+<channel id="ekhon-1.bd"><display-name>Ekhon 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekhon-1.jpg"/></channel>
+<channel id="ekhon-tv-1.bd"><display-name>Ekhon Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekhon-tv%20%281%29.jpg"/></channel>
+<channel id="ekushy-tv-1.bd"><display-name>Ekushy Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ekushy-tv-1.jpg"/></channel>
+<channel id="eman-channel.bd"><display-name>Eman Channel</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/eman-channel.jpg"/></channel>
+<channel id="enterr-10.bd"><display-name>Enterr 10</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/enterr-10.jpg"/></channel>
+<channel id="espn-1.bd"><display-name>Espn 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/espn-1.jpg"/></channel>
+<channel id="espn-2.bd"><display-name>Espn 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/espn-2.jpg"/></channel>
+<channel id="etv.bd"><display-name>Etv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/etv.jpg"/></channel>
+<channel id="euro-sports.bd"><display-name>Euro Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/euro-sports.jpg"/></channel>
+<channel id="eurosport-hd.bd"><display-name>Eurosport Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/eurosport-hd.jpg"/></channel>
+<channel id="eurosports-hd.bd"><display-name>Eurosports Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/eurosports-hd.jpg"/></channel>
+<channel id="family-jr.bd"><display-name>Family Jr</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/family-jr.jpg"/></channel>
+<channel id="fast-sports-hd.bd"><display-name>Fast Sports Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/fast-sports-hd.jpg"/></channel>
+<channel id="food-network.bd"><display-name>Food Network</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/food-network.jpg"/></channel>
+<channel id="fox-cricket-501-hd.bd"><display-name>Fox Cricket 501 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/fox-cricket-501-hd.jpg"/></channel>
+<channel id="fox-weather.bd"><display-name>Fox Weather</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/fox-weather.jpg"/></channel>
+<channel id="gaan-bangla.bd"><display-name>Gaan Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/gaan-bangla.jpg"/></channel>
+<channel id="gazi-tv.bd"><display-name>Gazi Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/gazi-tv.jpg"/></channel>
+<channel id="geo-ent.bd"><display-name>Geo Ent</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/geo-ent.jpg"/></channel>
+<channel id="geo-news-hd.bd"><display-name>Geo News Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/geo-news-hd.jpg"/></channel>
+<channel id="global-tv.bd"><display-name>Global Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/global-tv.jpg"/></channel>
+<channel id="golf-channel.bd"><display-name>Golf Channel</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/golf-channel.jpg"/></channel>
+<channel id="golf-sports.bd"><display-name>Golf Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/golf-sports.jpg"/></channel>
+<channel id="gtv.bd"><display-name>Gtv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/gtv.jpg"/></channel>
+<channel id="hadi-tv.bd"><display-name>Hadi Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hadi-tv.jpg"/></channel>
+<channel id="hbo-2.bd"><display-name>Hbo 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hbo-2.jpg"/></channel>
+<channel id="hbo-hd.bd"><display-name>Hbo Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hbo-hd.jpg"/></channel>
+<channel id="hgtv.bd"><display-name>Hgtv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hgtv.jpg"/></channel>
+<channel id="history-tv-hd.bd"><display-name>History Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/history-tv-hd.jpg"/></channel>
+<channel id="hitz-music.bd"><display-name>Hitz Music</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hitz-music.jpg"/></channel>
+<channel id="hum-masala.bd"><display-name>Hum Masala</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hum-masala.jpg"/></channel>
+<channel id="hum-sitaray.bd"><display-name>Hum Sitaray</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hum-sitaray.jpg"/></channel>
+<channel id="hum-sitarey.bd"><display-name>Hum Sitarey</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hum-sitarey.jpg"/></channel>
+<channel id="hum-tv.bd"><display-name>Hum Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hum-tv.jpg"/></channel>
+<channel id="hum.bd"><display-name>Hum</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hum.jpg"/></channel>
+<channel id="hungama.bd"><display-name>Hungama</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/hungama.jpg"/></channel>
+<channel id="ibtv-usa.bd"><display-name>Ibtv Usa</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ibtv-usa.jpg"/></channel>
+<channel id="independent-tv-1.bd"><display-name>Independent Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/independent-tv-1.jpg"/></channel>
+<channel id="investigation-discovery-hd.bd"><display-name>Investigation Discovery Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/investigation-discovery-hd.jpg"/></channel>
+<channel id="islam-tv.bd"><display-name>Islam Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/islam-tv.jpg"/></channel>
+<channel id="its-not-you-its-me-2021.bd"><display-name>Its Not You Its Me 2021</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/its-not-you-its-me-2021.jpg"/></channel>
+<channel id="jalsha-movies.bd"><display-name>Jalsha Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/jalsha-movies.jpg"/></channel>
+<channel id="khushboo-bangla.bd"><display-name>Khushboo Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/khushboo-bangla.jpg"/></channel>
+<channel id="khushboo.bd"><display-name>Khushboo</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/khushboo.jpg"/></channel>
+<channel id="kolkata-tv.bd"><display-name>Kolkata Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/kolkata-tv.jpg"/></channel>
+<channel id="laliga.bd"><display-name>Laliga</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/laliga.jpg"/></channel>
+<channel id="lotus-tv.bd"><display-name>Lotus Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/lotus-tv.jpg"/></channel>
+<channel id="maasranga-1.bd"><display-name>Maasranga 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/maasranga-1.jpg"/></channel>
+<channel id="maasranga.bd"><display-name>Maasranga</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/maasranga.jpg"/></channel>
+<channel id="madani-tv-hd.bd"><display-name>Madani Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/madani-tv-hd.jpg"/></channel>
+<channel id="manoranjan-tv.bd"><display-name>Manoranjan Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/manoranjan-tv.jpg"/></channel>
+<channel id="mastiii-music.bd"><display-name>Mastiii Music</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mastiii-music.jpg"/></channel>
+<channel id="me-tv.bd"><display-name>Me Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/me-tv.jpg"/></channel>
+<channel id="millennium-tv.bd"><display-name>Millennium Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/millennium-tv.jpg"/></channel>
+<channel id="mn-plus.bd"><display-name>Mn Plus</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mn-plus.jpg"/></channel>
+<channel id="mnx-hd.bd"><display-name>Mnx Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mnx-hd.jpg"/></channel>
+<channel id="mohona-tv-1.bd"><display-name>Mohona Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/mohona-tv-1.jpg"/></channel>
+<channel id="movie-bangla-tv-1.bd"><display-name>Movie Bangla Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/movie-bangla-tv-1.jpg"/></channel>
+<channel id="movie-bangla-tv.bd"><display-name>Movie Bangla Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/movie-bangla-tv.jpg"/></channel>
+<channel id="movies-now-hd.bd"><display-name>Movies Now Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/movies-now-hd.jpg"/></channel>
+<channel id="msnbc-news.bd"><display-name>Msnbc News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/msnbc-news.jpg"/></channel>
+<channel id="my-tv-1.bd"><display-name>My Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/my-tv%20%281%29.jpg"/></channel>
+<channel id="nagorik-tv-1.bd"><display-name>Nagorik Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nagorik-tv-1.jpg"/></channel>
+<channel id="nat-geo-tv.bd"><display-name>Nat Geo Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nat-geo-tv.jpg"/></channel>
+<channel id="natgeo-hd.bd"><display-name>Natgeo Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/natgeo-hd.jpg"/></channel>
+<channel id="natgeo-wild-hd.bd"><display-name>Natgeo Wild Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/natgeo-wild-hd.jpg"/></channel>
+<channel id="nbc-sports.bd"><display-name>Nbc Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nbc-sports.jpg"/></channel>
+<channel id="news-1-india.bd"><display-name>News 1 India</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/news-1-india.jpg"/></channel>
+<channel id="news-24-bd.bd"><display-name>News 24 Bd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/news-24-bd.jpg"/></channel>
+<channel id="news24.bd"><display-name>News24</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/news24.jpg"/></channel>
+<channel id="nexus-tv-1.bd"><display-name>Nexus Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nexus-tv%20%281%29.jpg"/></channel>
+<channel id="nhk-world.bd"><display-name>Nhk World</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nhk-world.jpg"/></channel>
+<channel id="nick-jr.bd"><display-name>Nick Jr</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nick-jr.jpg"/></channel>
+<channel id="nick.bd"><display-name>Nick</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nick.jpg"/></channel>
+<channel id="nickelodeon.bd"><display-name>Nickelodeon</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nickelodeon.jpg"/></channel>
+<channel id="nickjr.bd"><display-name>Nickjr</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/nickjr.jpg"/></channel>
+<channel id="ntv-1.bd"><display-name>Ntv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ntv-1.jpg"/></channel>
+<channel id="oman-sports-tv.bd"><display-name>Oman Sports Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/oman-sports-tv.jpg"/></channel>
+<channel id="peace-tv-bangla-hd.bd"><display-name>Peace Tv Bangla Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/peace-tv-bangla-hd.jpg"/></channel>
+<channel id="peace-tv-bangla.bd"><display-name>Peace Tv Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/peace-tv-bangla.jpg"/></channel>
+<channel id="peace-tv-urdu-hd.bd"><display-name>Peace Tv Urdu Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/peace-tv-urdu-hd.jpg"/></channel>
+<channel id="peace-tv.bd"><display-name>Peace Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/peace-tv.jpg"/></channel>
+<channel id="peoples-radio.bd"><display-name>Peoples Radio</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/peoples-radio.jpg"/></channel>
+<channel id="persiana-sports.bd"><display-name>Persiana Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/persiana-sports.jpg"/></channel>
+<channel id="persiana-travel.bd"><display-name>Persiana Travel</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/persiana-travel.jpg"/></channel>
+<channel id="pictures-hd.bd"><display-name>Pictures Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/pictures-hd.jpg"/></channel>
+<channel id="pictures.bd"><display-name>Pictures</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/pictures.jpg"/></channel>
+<channel id="pogo-1.bd"><display-name>Pogo 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/pogo-1.jpg"/></channel>
+<channel id="pogo.bd"><display-name>Pogo</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/pogo.jpg"/></channel>
+<channel id="premier-sports-1.bd"><display-name>Premier Sports 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/premier-sports-1.jpg"/></channel>
+<channel id="ptv-sports-hd.bd"><display-name>Ptv Sports Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ptv-sports-hd.jpg"/></channel>
+<channel id="ptv-sports.bd"><display-name>Ptv Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ptv-sports.jpg"/></channel>
+<channel id="ptv-spotrs.bd"><display-name>Ptv Spotrs</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ptv-spotrs.jpg"/></channel>
+<channel id="radio-bhumi.bd"><display-name>Radio Bhumi</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/radio-bhumi.jpg"/></channel>
+<channel id="radio-din-raat.bd"><display-name>Radio Din Raat</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/radio-din-raat.jpg"/></channel>
+<channel id="radio-today.bd"><display-name>Radio Today</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/radio-today.jpg"/></channel>
+<channel id="republic-bangla.bd"><display-name>Republic Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/republic-bangla.jpg"/></channel>
+<channel id="republic-tv-bharat.bd"><display-name>Republic Tv Bharat</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/republic-tv-bharat.jpg"/></channel>
+<channel id="romedy-now.bd"><display-name>Romedy Now</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/romedy-now.jpg"/></channel>
+<channel id="rta-sports.bd"><display-name>Rta Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/rta-sports.jpg"/></channel>
+<channel id="rtv-islam.bd"><display-name>Rtv Islam</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/rtv-islam.jpg"/></channel>
+<channel id="rtv.bd"><display-name>Rtv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/rtv.jpg"/></channel>
+<channel id="sa-tv-1.bd"><display-name>Sa Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sa-tv-1.jpg"/></channel>
+<channel id="sa-tv.bd"><display-name>Sa Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sa-tv.jpg"/></channel>
+<channel id="sangsad-tv-1.bd"><display-name>Sangsad Tv 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sangsad-tv-1.jpg"/></channel>
+<channel id="saudia-radio.bd"><display-name>Saudia Radio</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/saudia-radio.jpg"/></channel>
+<channel id="sky-cinema-animation.bd"><display-name>Sky Cinema Animation</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-cinema-animation.jpg"/></channel>
+<channel id="sky-cinema.bd"><display-name>Sky Cinema</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-cinema.jpg"/></channel>
+<channel id="sky-news.bd"><display-name>Sky News</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-news.jpg"/></channel>
+<channel id="sky-sport-1.bd"><display-name>Sky Sport 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-1.png"/></channel>
+<channel id="sky-sport-3.bd"><display-name>Sky Sport 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-3.png"/></channel>
+<channel id="sky-sport-6-nz.bd"><display-name>Sky Sport 6 Nz</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-6-nz.jpg"/></channel>
+<channel id="sky-sport-nz-1.bd"><display-name>Sky Sport Nz 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-1.jpg"/></channel>
+<channel id="sky-sport-nz-2.bd"><display-name>Sky Sport Nz 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-2.jpg"/></channel>
+<channel id="sky-sport-nz-3.bd"><display-name>Sky Sport Nz 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-3.jpg"/></channel>
+<channel id="sky-sport-nz-5.bd"><display-name>Sky Sport Nz 5</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-5.jpg"/></channel>
+<channel id="sky-sport-nz-7.bd"><display-name>Sky Sport Nz 7</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-7.jpg"/></channel>
+<channel id="sky-sport-nz-8.bd"><display-name>Sky Sport Nz 8</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-8.jpg"/></channel>
+<channel id="sky-sport-nz-9.bd"><display-name>Sky Sport Nz 9</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sport-nz-9.jpg"/></channel>
+<channel id="sky-sports-action.bd"><display-name>Sky Sports Action</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-action.jpg"/></channel>
+<channel id="sky-sports-arena.bd"><display-name>Sky Sports Arena</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-arena.jpg"/></channel>
+<channel id="sky-sports-cricket.bd"><display-name>Sky Sports Cricket</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-cricket.jpg"/></channel>
+<channel id="sky-sports-f1.bd"><display-name>Sky Sports F1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-f1.jpg"/></channel>
+<channel id="sky-sports-football.bd"><display-name>Sky Sports Football</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-football.jpg"/></channel>
+<channel id="sky-sports-golf.bd"><display-name>Sky Sports Golf</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-golf.jpg"/></channel>
+<channel id="sky-sports-main-event.bd"><display-name>Sky Sports Main Event</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-main-event.jpg"/></channel>
+<channel id="sky-sports-mix.bd"><display-name>Sky Sports Mix</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-mix.jpg"/></channel>
+<channel id="sky-sports-plus.bd"><display-name>Sky Sports Plus</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-plus.jpg"/></channel>
+<channel id="sky-sports-premier-league.bd"><display-name>Sky Sports Premier League</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-premier-league.jpg"/></channel>
+<channel id="sky-sports-tennis.bd"><display-name>Sky Sports Tennis</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sky-sports-tennis.jpg"/></channel>
+<channel id="somoy-news-tv.bd"><display-name>Somoy News Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/somoy-news-tv.jpg"/></channel>
+<channel id="somoy.bd"><display-name>Somoy</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/somoy.jpg"/></channel>
+<channel id="sonic.bd"><display-name>Sonic</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sonic.jpg"/></channel>
+<channel id="sony-aat.bd"><display-name>Sony Aat</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-aat.jpg"/></channel>
+<channel id="sony-aath.bd"><display-name>Sony Aath</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-aath.jpg"/></channel>
+<channel id="sony-bbc-earth-hd-1.bd"><display-name>Sony Bbc Earth Hd 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-bbc-earth-hd-1.jpg"/></channel>
+<channel id="sony-bbc-earth-hd.bd"><display-name>Sony Bbc Earth Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-bbc-earth-hd.jpg"/></channel>
+<channel id="sony-ent-hd.bd"><display-name>Sony Ent Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ent-hd.jpg"/></channel>
+<channel id="sony-enter-ten.bd"><display-name>Sony Enter Ten</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-enter-ten.jpg"/></channel>
+<channel id="sony-entertainment-television-hd.bd"><display-name>Sony Entertainment Television Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-entertainment-television-hd.jpg"/></channel>
+<channel id="sony-entertainment-television.bd"><display-name>Sony Entertainment Television</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-entertainment-television.jpg"/></channel>
+<channel id="sony-hd.bd"><display-name>Sony Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-hd.jpg"/></channel>
+<channel id="sony-marathi.bd"><display-name>Sony Marathi</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-marathi.jpg"/></channel>
+<channel id="sony-max-1.bd"><display-name>Sony Max</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max%20%281%29.jpg"/></channel>
+<channel id="sony-max-2.bd"><display-name>Sony Max 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max-2.jpg"/></channel>
+<channel id="sony-max-3.bd"><display-name>Sony Max 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max-3.jpg"/></channel>
+<channel id="sony-max-hd.bd"><display-name>Sony Max Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max-hd.jpg"/></channel>
+<channel id="sony-max.bd"><display-name>Sony Max</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max.jpg"/></channel>
+<channel id="sony-max2.bd"><display-name>Sony Max2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-max2.jpg"/></channel>
+<channel id="sony-pal.bd"><display-name>Sony Pal</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-pal.jpg"/></channel>
+<channel id="sony-pix-1.bd"><display-name>Sony Pix 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-pix-1.jpg"/></channel>
+<channel id="sony-pix-hd.bd"><display-name>Sony Pix Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-pix-hd.jpg"/></channel>
+<channel id="sony-sab-hd.bd"><display-name>Sony Sab Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sab-hd.jpg"/></channel>
+<channel id="sony-sab-hd1.bd"><display-name>Sony Sab Hd1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sab-hd1.jpg"/></channel>
+<channel id="sony-sab.bd"><display-name>Sony Sab</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sab.jpg"/></channel>
+<channel id="sony-sports-1-hd.bd"><display-name>Sony Sports 1 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sports-1-hd.jpg"/></channel>
+<channel id="sony-sports-2-hd.bd"><display-name>Sony Sports 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sports-2-hd.jpg"/></channel>
+<channel id="sony-sports-3.bd"><display-name>Sony Sports 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sports-3.jpg"/></channel>
+<channel id="sony-sports-4.bd"><display-name>Sony Sports 4</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sports-4.jpg"/></channel>
+<channel id="sony-sports-5-hd.bd"><display-name>Sony Sports 5 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-sports-5-hd.jpg"/></channel>
+<channel id="sony-ten-1.bd"><display-name>Sony Ten 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-1.jpg"/></channel>
+<channel id="sony-ten-2-hd.bd"><display-name>Sony Ten 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-2-hd.jpg"/></channel>
+<channel id="sony-ten-3-hd.bd"><display-name>Sony Ten 3 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-3-hd.jpg"/></channel>
+<channel id="sony-ten-3.bd"><display-name>Sony Ten 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-3.jpg"/></channel>
+<channel id="sony-ten-4-hd.bd"><display-name>Sony Ten 4 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-4-hd.jpg"/></channel>
+<channel id="sony-ten-4.bd"><display-name>Sony Ten 4</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-4.jpg"/></channel>
+<channel id="sony-ten-5-hd.bd"><display-name>Sony Ten 5 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-5-hd.jpg"/></channel>
+<channel id="sony-ten-5.bd"><display-name>Sony Ten 5</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-5.jpg"/></channel>
+<channel id="sony-ten-cricket.bd"><display-name>Sony Ten Cricket</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-cricket.jpg"/></channel>
+<channel id="sony-ten-sports-1-hd.bd"><display-name>Sony Ten Sports 1 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-sports-1-hd.jpg"/></channel>
+<channel id="sony-ten-sports-2-hd.bd"><display-name>Sony Ten Sports 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-sports-2-hd.jpg"/></channel>
+<channel id="sony-ten-sports-5-hd.bd"><display-name>Sony Ten Sports 5 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-ten-sports-5-hd.jpg"/></channel>
+<channel id="sony-tv-hd.bd"><display-name>Sony Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-tv-hd.jpg"/></channel>
+<channel id="sony-tv.bd"><display-name>Sony Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-tv.jpg"/></channel>
+<channel id="sony-wah.bd"><display-name>Sony Wah</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-wah.jpg"/></channel>
+<channel id="sony-yay-1.bd"><display-name>Sony Yay 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-yay-1.jpg"/></channel>
+<channel id="sony-yay.bd"><display-name>Sony Yay</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sony-yay.jpg"/></channel>
+<channel id="ssc-sports-5-hd.bd"><display-name>Ssc Sports 5 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ssc-sports-5-hd.jpg"/></channel>
+<channel id="ssc-sports.bd"><display-name>Ssc Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ssc-sports.jpg"/></channel>
+<channel id="star-bharat-hd.bd"><display-name>Star Bharat Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-bharat-hd.jpg"/></channel>
+<channel id="star-gold-2-hd.bd"><display-name>Star Gold 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-gold-2-hd.jpg"/></channel>
+<channel id="star-gold-hd.bd"><display-name>Star Gold Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-gold-hd.jpg"/></channel>
+<channel id="star-gold-select-hd.bd"><display-name>Star Gold Select Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-gold-select-hd.jpg"/></channel>
+<channel id="star-gold.bd"><display-name>Star Gold</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-gold.jpg"/></channel>
+<channel id="star-jalsha-1.bd"><display-name>Star Jalsha</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha%20%281%29.jpg"/></channel>
+<channel id="star-jalsha-hd-1.bd"><display-name>Star Jalsha Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha-hd%20%281%29.jpg"/></channel>
+<channel id="star-jalsha-movies.bd"><display-name>Star Jalsha Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-jalsha-movies.jpg"/></channel>
+<channel id="star-movies-hd.bd"><display-name>Star Movies Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-movies-hd.jpg"/></channel>
+<channel id="star-movies-select-hd.bd"><display-name>Star Movies Select Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-movies-select-hd.jpg"/></channel>
+<channel id="star-movies.bd"><display-name>Star Movies</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-movies.jpg"/></channel>
+<channel id="star-plus-1.bd"><display-name>Star Plus</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-plus%20%281%29.jpg"/></channel>
+<channel id="star-plus-hd-1.bd"><display-name>Star Plus Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-plus-hd%20%281%29.jpg"/></channel>
+<channel id="star-plus-hd.bd"><display-name>Star Plus Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-plus-hd.jpg"/></channel>
+<channel id="star-plus.bd"><display-name>Star Plus</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-plus.jpg"/></channel>
+<channel id="star-select-1-hd.bd"><display-name>Star Select 1 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-select-1-hd.jpg"/></channel>
+<channel id="star-select1.bd"><display-name>Star Select1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-select1.jpg"/></channel>
+<channel id="star-select2.bd"><display-name>Star Select2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-select2.jpg"/></channel>
+<channel id="star-sport-select-1.bd"><display-name>Star Sport Select 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sport-select-1.jpg"/></channel>
+<channel id="star-sports-1-hd-1.bd"><display-name>Star Sports 1 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-1-hd%20%281%29.jpg"/></channel>
+<channel id="star-sports-1-hd.bd"><display-name>Star Sports 1 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-1-hd.jpg"/></channel>
+<channel id="star-sports-1-hindi.bd"><display-name>Star Sports 1 Hindi</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-1-hindi.jpg"/></channel>
+<channel id="star-sports-1.bd"><display-name>Star Sports 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-1.jpg"/></channel>
+<channel id="star-sports-2-hd-1.bd"><display-name>Star Sports 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-2-hd%20%281%29.jpg"/></channel>
+<channel id="star-sports-3.bd"><display-name>Star Sports 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-3.jpg"/></channel>
+<channel id="star-sports-select-1.bd"><display-name>Star Sports Select 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-select-1.jpg"/></channel>
+<channel id="star-sports-select-2-hd.bd"><display-name>Star Sports Select 2 Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-select-2-hd.jpg"/></channel>
+<channel id="star-sports-select-2.bd"><display-name>Star Sports Select 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports-select-2.jpg"/></channel>
+<channel id="star-sports2.bd"><display-name>Star Sports2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/star-sports2.jpg"/></channel>
+<channel id="sun-bangla-hd.bd"><display-name>Sun Bangla Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/sun-bangla-hd.jpg"/></channel>
+<channel id="super-football.bd"><display-name>Super Football</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/super-football.jpg"/></channel>
+<channel id="super-hungama.bd"><display-name>Super Hungama</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/super-hungama.jpg"/></channel>
+<channel id="super-premier-league.bd"><display-name>Super Premier League</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/super-premier-league.jpg"/></channel>
+<channel id="t-sports-hd.bd"><display-name>T Sports Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/t-sports-hd.jpg"/></channel>
+<channel id="t-sports.bd"><display-name>T Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/t-sports.jpg"/></channel>
+<channel id="taqbeer.bd"><display-name>Taqbeer</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/taqbeer.jpg"/></channel>
+<channel id="ten-cricket.bd"><display-name>Ten Cricket</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ten-cricket.jpg"/></channel>
+<channel id="ten-sports.bd"><display-name>Ten Sports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ten-sports.jpg"/></channel>
+<channel id="theq.bd"><display-name>Theq</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/theq.jpg"/></channel>
+<channel id="time-tv-usa.bd"><display-name>Time Tv Usa</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/time-tv-usa.jpg"/></channel>
+<channel id="tlc-hd-1.bd"><display-name>Tlc Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tlc-hd%20%281%29.jpg"/></channel>
+<channel id="tlc-hd.bd"><display-name>Tlc Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tlc-hd.jpg"/></channel>
+<channel id="tnt-1.bd"><display-name>Tnt 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tnt-1.jpg"/></channel>
+<channel id="tnt-2.bd"><display-name>Tnt 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tnt-2.jpg"/></channel>
+<channel id="tnt-3.bd"><display-name>Tnt 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tnt-3.jpg"/></channel>
+<channel id="tnt-4.bd"><display-name>Tnt 4</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tnt-4.jpg"/></channel>
+<channel id="travel-channel.bd"><display-name>Travel Channel</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/travel-channel.jpg"/></channel>
+<channel id="tsn-1.bd"><display-name>Tsn 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tsn-1.jpg"/></channel>
+<channel id="tsn-3.bd"><display-name>Tsn 3</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tsn-3.jpg"/></channel>
+<channel id="tsport-7.bd"><display-name>Tsport 7</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tsport-7.jpg"/></channel>
+<channel id="tsports.bd"><display-name>Tsports</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tsports.jpg"/></channel>
+<channel id="tv-hd.bd"><display-name>Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/tv-hd.jpg"/></channel>
+<channel id="usa-tv.bd"><display-name>Usa Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/usa-tv.jpg"/></channel>
+<channel id="weather-spy.bd"><display-name>Weather Spy</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/weather-spy.jpg"/></channel>
+<channel id="willow-hd-2.bd"><display-name>Willow Hd 2</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/willow-hd-2.jpg"/></channel>
+<channel id="willow-hd-tv.bd"><display-name>Willow Hd Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/willow-hd-tv.jpg"/></channel>
+<channel id="willow-hd.bd"><display-name>Willow Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/willow-hd.jpg"/></channel>
+<channel id="wion.bd"><display-name>Wion</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/wion.jpg"/></channel>
+<channel id="ytv.bd"><display-name>Ytv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/ytv.jpg"/></channel>
+<channel id="zee-action.bd"><display-name>Zee Action</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-action.jpg"/></channel>
+<channel id="zee-anmol.bd"><display-name>Zee Anmol</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-anmol.jpg"/></channel>
+<channel id="zee-bangla-1.bd"><display-name>Zee Bangla</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bangla%20%281%29.jpg"/></channel>
+<channel id="zee-bangla-cinema-1.bd"><display-name>Zee Bangla Cinema 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bangla-cinema-1.jpg"/></channel>
+<channel id="zee-bangla-cinema.bd"><display-name>Zee Bangla Cinema</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bangla-cinema.jpg"/></channel>
+<channel id="zee-bangla-hd.bd"><display-name>Zee Bangla Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bangla-hd.jpg"/></channel>
+<channel id="zee-bollywood.bd"><display-name>Zee Bollywood</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-bollywood.jpg"/></channel>
+<channel id="zee-cafe-hd-1.bd"><display-name>Zee Cafe Hd 1</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-cafe-hd-1.jpg"/></channel>
+<channel id="zee-cafe-hd.bd"><display-name>Zee Cafe Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-cafe-hd.jpg"/></channel>
+<channel id="zee-cafe.bd"><display-name>Zee Cafe</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-cafe.jpg"/></channel>
+<channel id="zee-cinema-hd.bd"><display-name>Zee Cinema Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-cinema-hd.jpg"/></channel>
+<channel id="zee-cinema.bd"><display-name>Zee Cinema</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-cinema.jpg"/></channel>
+<channel id="zee-tv-1.bd"><display-name>Zee Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-tv%20%281%29.jpg"/></channel>
+<channel id="zee-tv-hd.bd"><display-name>Zee Tv Hd</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-tv-hd.jpg"/></channel>
+<channel id="zee-tv.bd"><display-name>Zee Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zee-tv.jpg"/></channel>
+<channel id="zing.bd"><display-name>Zing</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zing.jpg"/></channel>
+<channel id="zoom-tv.bd"><display-name>Zoom Tv</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zoom-tv.jpg"/></channel>
+<channel id="zoom.bd"><display-name>Zoom</display-name><icon src="https://raw.githubusercontent.com/manikappsstore/logo/main/zoom.jpg"/></channel>
+</tv>
